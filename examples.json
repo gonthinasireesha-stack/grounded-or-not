@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Supported",
+    "reference": "Customers can return items within 7 days. Refunds are sent within 3 days. Items must be returned with tags.",
+    "answer": "Customers can return items within 7 days. Refunds are sent within 3 days."
+  },
+  {
+    "name": "Not supported",
+    "reference": "Customers can return items within 7 days. Refunds are sent within 3 days. Items must be returned with tags.",
+    "answer": "Pickup is free for all returns."
+  },
+  {
+    "name": "Mixed",
+    "reference": "Customers can return items within 7 days. Refunds are sent within 3 days. Items must be returned with tags.",
+    "answer": "Items must be returned with tags. Customers also get a free gift with every return."
+  }
+]
